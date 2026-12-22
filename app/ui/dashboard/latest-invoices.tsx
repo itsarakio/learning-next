@@ -3,6 +3,8 @@ import clsx from 'clsx';
 import Image from 'next/image';
 import { } from '@/app/ui/fonts';
 import { LatestInvoice } from '@/app/lib/definitions';
+import { lusitana } from '@/app/ui/fonts';
+
 export default async function LatestInvoices({
   latestInvoices,
 }: {
